@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.hook-testing-cache/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.log
